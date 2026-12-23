@@ -6,3 +6,4 @@ addressing_routing/__pycache__
 ping/.DS_Store
 zabbix/agent/bin/
 zabbix/agent/sbin/
+yandex_review_generator/.env
